@@ -52,6 +52,8 @@ Each a **"party"** and together the **"parties"**.
 
 3.4 We do not guarantee that the Platform will be uninterrupted or error-free. We may need to suspend access for maintenance, and will give you notice where reasonably practicable.
 
+3.5 **Custom development.** Any custom design or development work is delivered per the scope described in the Order Form (or a linked statement of work). You will provide feedback within the agreed feedback window. Feedback given outside that window, or feedback that changes the agreed designs or functionality, will be scheduled as a follow-up project and separately quoted.
+
 ---
 
 ## 4. Fees and payment
@@ -78,11 +80,17 @@ Each a **"party"** and together the **"parties"**.
 
 5.1 **You are the merchant of record.** Bookings are contracts between you and your Guests. You, not Gather, are the seller of the Retreat. We provide the technology and services that enable Bookings; we do not sell the Retreat and are not a party to any contract between you and a Guest.
 
-5.2 **Guest funds.** Booking payments (less our fees and Stripe's fees) are settled to your connected Stripe account in accordance with Stripe's payout schedule and terms. Your relationship with Stripe is governed by Stripe's own terms, which you agree to separately.
+5.2 **Guest funds and settlement.** Booking payments (less our fees and Stripe's fees) are settled to you either (a) to your connected Stripe account in accordance with Stripe's payout schedule and terms, or (b) where payments are collected into Gather's payment account, **weekly in arrears** (the sales week runs 00:00 Saturday to 23:59 Friday GMT; purchases after the cut-off roll into the following week's run), as applicable to your setup. Your relationship with Stripe is governed by Stripe's own terms, which you agree to separately.
+
+5.2A **Transacted basis.** Settlement is on a **transacted basis**: only funds actually collected and cleared from Guests are settled. **On a deposit, instalment, or partially-paid Booking, only the amount the Guest has actually paid is settled — never the full Booking value.** Gather never owes you money a Guest has not paid.
 
 5.3 **Refunds and cancellations.** You set your own cancellation and refund policy for your Retreats, and you must publish it clearly to Guests. **You are solely responsible for all refunds** owed to Guests. Where a refund is due, the refunded amount is borne by you. Our Transaction Fee on a Booking is non-refundable once the Booking is processed, save where we are required by law to refund it or where we agree otherwise in writing.
 
 5.4 **Guest complaints.** Complaints, safety issues, and claims relating to a Retreat are your responsibility to resolve. You will handle them promptly and in good faith.
+
+5.5 **Reserve.** Gather may hold a **reserve** (the percentage set out in the Order Form, default **0%**) from scheduled payouts, calculated on a per-payout basis, to cover potential Guest refunds, chargebacks, and cancellations. We may adjust the reserve percentage at our reasonable discretion in response to your standing on the Platform and risk profile, on notice to you. Any amount held in reserve is released in the payout period after your Retreat has successfully completed and no related liabilities remain outstanding.
+
+5.6 **KYC & AML.** Because payments are processed on your behalf, Gather and/or its payment processor must complete know-your-customer and anti-money-laundering checks on you and verify your bank details before any payment can be made to you. You are responsible for promptly providing any information requested for these checks. **We are not responsible for payment delays caused by a delay in receiving requested information.**
 
 ---
 
@@ -96,8 +104,11 @@ Each a **"party"** and together the **"parties"**.
 - (b) hold and maintain all licences, permits, registrations, and insurance required to run your Retreats lawfully in every location where they take place, including appropriate public liability and, where relevant, professional or activity-specific insurance;
 - (c) comply with all laws that apply to you and your Retreats, including consumer protection, health and safety, and data protection laws in every relevant jurisdiction;
 - (d) treat your Guests fairly and honour the terms you offer them;
-- (e) keep your account credentials secure and not share access without our consent; and
-- (f) not use the Platform for anything unlawful, fraudulent, or outside the purpose of marketing and managing genuine Retreats.
+- (e) keep your account credentials secure and not share access without our consent;
+- (f) not use the Platform for anything unlawful, fraudulent, or outside the purpose of marketing and managing genuine Retreats;
+- (g) inform Gather at least **48 hours in advance** of any campaign or activity expected to drive high traffic volumes (anything that could drive more than **5,000 visitors** to your site) ahead of a launch;
+- (h) make any **domain or DNS changes at least 48 hours** before any launch or campaign, to allow for DNS propagation; and
+- (i) not request custom front-end or back-end changes **within 48 hours of an upcoming launch**, to limit technical risk and protect the integrity of your launch and sales.
 
 6.3 You are responsible for the content you upload (text, images, and other materials) and you confirm you have the right to use it and that it does not infringe anyone else's rights.
 
@@ -112,6 +123,8 @@ Each a **"party"** and together the **"parties"**.
 7.3 **Done-for-you deliverables.** Where we create bespoke deliverables for you as part of the Services (for example a website), ownership of those specific deliverables is as set out in the Order Form. In the absence of a specific term, you receive a licence to use them for your Retreats, and we retain ownership of any underlying tools, frameworks, and reusable components.
 
 7.4 **Feedback.** If you give us feedback or suggestions, we may use them freely without obligation to you.
+
+7.5 **Marketing communications.** Gather may issue a press release, social media post, or blog about our partnership, and may ask you to participate in a case study (video or article format). Where requested, this is subject to your approval, not to be unreasonably withheld.
 
 ---
 

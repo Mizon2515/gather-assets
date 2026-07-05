@@ -28,6 +28,8 @@ This Order Form is entered into under, and forms part of, the **Gather Host Agre
 | Dispute / chargeback fee | £20 per dispute or chargeback |
 | Payment processing | Stripe fees passed through to Host (in addition to the above) |
 | Billing currency | GBP (£) |
+| Reserve | Gather may hold up to _____% (default **0%**) of scheduled payouts to cover refunds, chargebacks and cancellations, with the right to adjust per clause 5.5 |
+| Settlement | Weekly in arrears where funds are collected by Gather; transacted basis — only funds actually paid by guests are settled (clauses 5.2–5.2A) |
 
 **Services included**
 
@@ -35,6 +37,7 @@ This Order Form is entered into under, and forms part of, the **Gather Host Agre
 |---|---|
 | Platform access | ☐ Yes |
 | Done-for-you services | *(e.g. website build, email automation, growth support — list here)* |
+| Custom development scope | Per clause 3.5 — feedback within the agreed window; out-of-window or scope-changing feedback is quoted as a follow-up project |
 | Ownership of bespoke deliverables | *(specify, or leave to default in clause 7.3)* |
 
 **Term**
@@ -42,6 +45,7 @@ This Order Form is entered into under, and forms part of, the **Gather Host Agre
 | Field | Detail |
 |---|---|
 | Start date | |
+| Target on-sale date | |
 | Initial term | _____ months |
 | Renewal | Auto-renews for successive periods of the same length |
 | Notice to not renew / terminate | 30 days before end of current term |
@@ -89,6 +93,8 @@ Name: ________________  Signature: ________________  Date: ________
 | Dispute / chargeback fee | £20 per dispute or chargeback |
 | Payment processing | Stripe fees passed through to Host (in addition to the above) |
 | Billing currency | GBP (£) |
+| Reserve | **0%** of scheduled payouts, with the right to adjust per clause 5.5 |
+| Settlement | Weekly in arrears where funds are collected by Gather; transacted basis — only funds actually paid by guests are settled (clauses 5.2–5.2A) |
 
 **Services included**
 
@@ -96,6 +102,7 @@ Name: ________________  Signature: ________________  Date: ________
 |---|---|
 | Platform access | Yes |
 | Done-for-you services | *[list what this host gets — e.g. website build, email automation]* |
+| Custom development scope | Per clause 3.5 — feedback within the agreed window; out-of-window or scope-changing feedback is quoted as a follow-up project |
 | Ownership of bespoke deliverables | Licence to Host per Host Agreement clause 7.3 |
 
 **Term**
@@ -103,6 +110,7 @@ Name: ________________  Signature: ________________  Date: ________
 | Field | Detail |
 |---|---|
 | Start date | *[START DATE]* |
+| Target on-sale date | *[TARGET ON-SALE DATE]* |
 | Initial term | 12 months |
 | Renewal | Auto-renews monthly after the initial term; standard Subscription Fee applies from month 13 |
 | Notice to not renew / terminate | 30 days before end of current term |
